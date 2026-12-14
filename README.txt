@@ -1,9 +1,8 @@
 EMERGENCY ROUTE FINDER AND RESPONSE MANAGEMENT SYSTEM
-=====================================================
 
 ABOUT
 -----
-A terminal-based C++17 academic simulation that uses fixed arrays, linear
+A terminal-based simulation that uses fixed arrays, linear
 search, Bubble Sort, and an array-backed stack. It includes seven preset
 locations with sample geographic coordinates, three simulated route corridors,
 user-submitted emergency requests, admin authentication, and route history.
@@ -146,11 +145,3 @@ COMPILE ON LINUX
 g++ -std=c++17 -Wall -Wextra -pedantic EmergencyRouteFinder.cpp -o EmergencyRouteFinder
 ./EmergencyRouteFinder
 
-LIMITATIONS
------------
-- Sample facility coordinates and corridor geometry are illustrative.
-- Generated directions are not real navigation instructions.
-- There is no GPS device input, live traffic, road map, or mapping service.
-- Only three sample route corridors are available for each coordinate pair.
-- All program data and admin accounts reset when the application closes.
-- This is an academic simulation, not a real emergency response service.
